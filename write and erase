@@ -1,0 +1,48 @@
+
+N = int(input())
+
+A = list(map(int, input().split()))
+B = list(map(int, input().split()))
+C = list(map(int, input().split()))
+
+A.sort()
+B.sort()
+C.sort()
+
+result = 0
+
+for b in B:
+    countA = lower_bound(A, b)
+    countC = N - upper_bound(C, b)
+
+    result += countA * countC
+
+print(result)
+
+
+def lower_bound(arr, key):
+    l, r = 0, len(arr)
+
+    while l < r:
+        mid = (l + r) // 2
+
+        if arr[mid] < key:
+            l = mid + 1
+        else:
+            r = mid
+
+    return l
+
+
+def upper_bound(arr, key):
+    l, r = 0, len(arr)
+
+    while l < r:
+        mid = (l + r) // 2
+
+        if arr[mid] <= key:
+            l = mid + 1
+        else:
+            r = mid
+
+    return l
