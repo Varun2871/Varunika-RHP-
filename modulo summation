@@ -1,0 +1,7 @@
+import sys
+
+data = iter(map(int, sys.stdin.buffer.read().split()))
+n = next(data)
+
+total = sum(next(data) - 1 for _ in range(n))
+print(total)
