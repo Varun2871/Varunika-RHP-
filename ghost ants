@@ -1,0 +1,45 @@
+#include <algorithm>
+#include <iostream>
+#include <string>
+#include <vector>
+using namespace std;
+
+int main() {
+    ios::sync_with_stdio(false);
+    cin.tie(nullptr);
+
+    int n;
+    long long t;
+    cin >> n >> t;
+
+    string directions;
+    cin >> directions;
+
+    vector<long long> movingLeft;
+    vector<long long> movingRight;
+
+    for (int i = 0; i < n; i++) {
+        long long x;
+        cin >> x;
+
+        if (directions[i] == '0') {
+            movingLeft.push_back(x);
+        } else {
+            movingRight.push_back(x);
+        }
+    }
+
+    sort(movingLeft.begin(), movingLeft.end());
+
+    long long answer = 0;
+
+    for (long long x : movingRight) {
+        auto first = upper_bound(movingLeft.begin(), movingLeft.end(), x);
+        auto end = upper_bound(movingLeft.begin(), movingLeft.end(), x + 2 * t);
+
+        answer += end - first;
+    }
+
+    cout << answer << '\n';
+    return 0;
+}
