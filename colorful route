@@ -1,0 +1,75 @@
+#include <iostream>
+#include <queue>
+#include <vector>
+using namespace std;
+
+struct Road {
+    int to;
+    int color;
+};
+
+struct State {
+    int city;
+    int lastColor;
+    int distance;
+};
+
+int main() {
+    ios::sync_with_stdio(false);
+    cin.tie(nullptr);
+
+    int n, m;
+    cin >> n >> m;
+
+    vector<vector<Road>> graph(n + 1);
+
+    for (int i = 0; i < m; i++) {
+        int u, v, color;
+        cin >> u >> v >> color;
+        graph[u].push_back({v, color});
+    }
+
+    vector<int> firstColor(n + 1, -1);
+    vector<bool> usedSecondColor(n + 1, false);
+
+    queue<State> q;
+    // Color 0 means we haven't taken a road yet.
+    q.push({1, 0, 0});
+
+    while (!q.empty()) {
+        State current = q.front();
+        q.pop();
+
+        int city = current.city;
+        int lastColor = current.lastColor;
+        int nextDistance = current.distance + 1;
+
+        if (city == n) {
+            cout << current.distance << '\n';
+            return 0;
+        }
+
+        if (firstColor[city] == -1) {
+            firstColor[city] = lastColor;
+
+            // First arrival: use every road with a different color.
+            for (Road road : graph[city]) {
+                if (road.color != lastColor) {
+                    q.push({road.to, road.color, nextDistance});
+                }
+            }
+        } else if (lastColor != firstColor[city] && !usedSecondColor[city]) {
+            usedSecondColor[city] = true;
+
+            // Second distinct color: use the roads we skipped before.
+            for (Road road : graph[city]) {
+                if (road.color == firstColor[city]) {
+                    q.push({road.to, road.color, nextDistance});
+                }
+            }
+        }
+    }
+
+    cout << -1 << '\n';
+    return 0;
+}
