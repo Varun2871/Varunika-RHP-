@@ -1,0 +1,27 @@
+import sys
+
+
+def solve():
+    input = sys.stdin.readline
+    answers = []
+
+    for _ in range(int(input())):
+        n = int(input())
+        s = input().strip()
+
+        for i in range(n - 1):
+            if s[i] > s[i + 1]:
+                j = i + 1
+                while j < n and s[j] <= s[i]:
+                    j += 1
+
+                s = s[:i] + s[i + 1:j] + s[i] + s[j:]
+                break
+
+        answers.append(s)
+
+    sys.stdout.write("\n".join(answers) + "\n")
+
+
+if __name__ == "__main__":
+    solve()
