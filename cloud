@@ -1,0 +1,62 @@
+#include <iostream>
+#include <vector>
+using namespace std;
+
+const int SIZE = 2000;
+
+int coverage[SIZE + 2][SIZE + 2];
+int once[SIZE + 1][SIZE + 1];
+
+int main() {
+    ios::sync_with_stdio(false);
+    cin.tie(nullptr);
+
+    int n;
+    cin >> n;
+
+    vector<int> top(n), bottom(n), left(n), right(n);
+
+    for (int i = 0; i < n; i++) {
+        cin >> top[i] >> bottom[i] >> left[i] >> right[i];
+
+        coverage[top[i]][left[i]]++;
+        coverage[bottom[i] + 1][left[i]]--;
+        coverage[top[i]][right[i] + 1]--;
+        coverage[bottom[i] + 1][right[i] + 1]++;
+    }
+
+    int uncovered = 0;
+
+    for (int row = 1; row <= SIZE; row++) {
+        for (int col = 1; col <= SIZE; col++) {
+            coverage[row][col] += coverage[row - 1][col]
+                                + coverage[row][col - 1]
+                                - coverage[row - 1][col - 1];
+
+            if (coverage[row][col] == 0) {
+                uncovered++;
+            }
+
+            int coveredOnce = 0;
+            if (coverage[row][col] == 1) {
+                coveredOnce = 1;
+            }
+
+            once[row][col] = coveredOnce
+                           + once[row - 1][col]
+                           + once[row][col - 1]
+                           - once[row - 1][col - 1];
+        }
+    }
+
+    for (int i = 0; i < n; i++) {
+        int newlyUncovered = once[bottom[i]][right[i]]
+                           - once[top[i] - 1][right[i]]
+                           - once[bottom[i]][left[i] - 1]
+                           + once[top[i] - 1][left[i] - 1];
+
+        cout << uncovered + newlyUncovered << '\n';
+    }
+
+    return 0;
+}
