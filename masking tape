@@ -1,0 +1,46 @@
+#include <iostream>
+#include <string>
+#include <vector>
+using namespace std;
+
+int main() {
+    ios::sync_with_stdio(false);
+    cin.tie(nullptr);
+
+    int n, q;
+    cin >> n >> q;
+
+    vector<bool> masked(n, false);
+    string color(n, 'a');
+    char current = 'a';
+
+    for (int i = 0; i < q; ++i) {
+        int type;
+        cin >> type;
+
+        if (type == 1) {
+            int x;
+            cin >> x;
+            --x;
+
+            if (masked[x]) {
+                masked[x] = false;
+                color[x] = current;
+            } else {
+                masked[x] = true;
+            }
+        } else {
+            cin >> current;
+        }
+    }
+
+    string answer(n, current);
+    for (int i = 0; i < n; ++i) {
+        if (masked[i]) {
+            answer[i] = color[i];
+        }
+    }
+
+    cout << answer << '\n';
+    return 0;
+}
