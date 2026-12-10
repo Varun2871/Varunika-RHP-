@@ -1,0 +1,55 @@
+#include<bits/stdc++.h>
+using namespace std;
+using ll=long long int;
+const int diff[5] = {0,-1,0,1,0};
+
+void solve(){
+	 int n;
+	 cin >> n;
+	 vector<vector<int>> grid(n,vector<int>(n,0));
+	 for(int row = 0; row < n; row++){
+	 	for(int col = 0; col < n; col++){
+	 		cin >> grid[row][col];
+	 	}
+	 }    
+	 
+	 queue<pair<int,int>> q;
+	 vector<vector<int>> vis(n,vector<int> (n,-1));
+	 q.push({0,0});
+	 vis[0][0] = 1;
+	
+	 while(!q.empty()){
+	 		auto[row,col] = q.front();
+	 		q.pop();
+	 		for(int i = 0; i < 4; i++){
+	 			int ar = row + diff[i];
+	 			int ac = col + diff[i+1];
+	 			if(ar < n && ac < n && ar >= 0 && ac >= 0 && vis[ar][ac] == -1){
+	 				bool yes = false;
+	 				if(((ar + ac) % 2 == 1) && (grid[ar][ac] < grid[row][col])) {
+	 					yes = true;
+	 				}
+	 				else if(((ar + ac) % 2 == 0) && (grid[ar][ac] > grid[row][col])) {
+	 					yes = true;
+	 				}
+	 				
+	 			if(yes){
+	 				vis[ar][ac] = vis[row][col] + 1;
+	 				q.push({ar,ac});
+	 			}
+	 		  }
+	 		}
+	 	}
+	 cout<<vis[n-1][n-1]<<endl;          
+}
+	
+
+int main(){
+	int tc = 1;
+
+	while(tc--){
+		solve();
+	}
+	return 0;
+	
+}
