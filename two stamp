@@ -1,0 +1,47 @@
+#include <bits/stdc++.h>
+using namespace std;
+
+int main() {
+    int n, m;
+    cin >> n >> m;
+
+    vector<pair<int,int>> s(n), t(m);
+
+    for (auto &p : s)
+        cin >> p.first >> p.second;
+
+    for (auto &p : t)
+        cin >> p.first >> p.second;
+
+    sort(s.begin(), s.end());
+    sort(t.begin(), t.end());
+
+    int x1 = t[0].first - s[0].first;
+    int y1 = t[0].second - s[0].second;
+
+    int x2 = t[m-1].first - s[n-1].first;
+    int y2 = t[m-1].second - s[n-1].second;
+
+    set<pair<int,int>> ans(t.begin(), t.end());
+    set<pair<int,int>> check;
+
+    for (auto p : s) {
+        check.insert({p.first + x1, p.second + y1});
+        check.insert({p.first + x2, p.second + y2});
+    }
+
+    if (ans != check) {
+        cout << -1 << '\n';
+    }
+    else if (x1 == x2 && y1 == y2) {
+        cout << 1 << '\n';
+        cout << x1 << " " << y1 << '\n';
+    }
+    else {
+        cout << 2 << '\n';
+        cout << x1 << " " << y1 << '\n';
+        cout << x2 << " " << y2 << '\n';
+    }
+
+    return 0;
+}
