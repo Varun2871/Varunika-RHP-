@@ -1,0 +1,36 @@
+import sys
+from bisect import bisect_left
+
+input = sys.stdin.readline
+MOD = 10**9 + 7
+
+n, m = map(int, input().split())
+
+buses = {}
+for _ in range(m):
+    start, end = map(int, input().split())
+    if end not in buses:
+        buses[end] = []
+    buses[end].append(start)
+
+stops = [0]
+prefix = [0, 1]  
+answer = 0
+
+for end in sorted(buses):
+    ways = 0
+
+    for start in buses[end]:
+        first = bisect_left(stops, start)
+
+        ways += prefix[-1] - prefix[first]
+
+    ways %= MOD
+
+    stops.append(end)
+    prefix.append((prefix[-1] + ways) % MOD)
+
+    if end == n:
+        answer = ways
+
+print(answer)
