@@ -1,0 +1,23 @@
+import sys
+
+data = iter(map(int, sys.stdin.buffer.read().split()))
+n = next(data)
+m = next(data)
+
+intervals = []
+for _ in range(m):
+    a = next(data)
+    b = next(data)
+    intervals.append((a, b - 1))
+
+intervals.sort(key=lambda interval: interval[1])
+
+count = 0
+last_removed = -1
+
+for left, right in intervals:
+    if last_removed < left:
+        count += 1
+        last_removed = right
+
+print(count)
