@@ -1,0 +1,11 @@
+n = int(input())
+boxes = list(map(int, input().split()))
+weights = list(map(int, input().split()))
+
+heaviest = [0] * (n + 1)
+
+for i in range(n):
+    box = boxes[i]
+    heaviest[box] = max(heaviest[box], weights[i])
+
+print(sum(weights) - sum(heaviest))
