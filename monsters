@@ -1,0 +1,26 @@
+n = int(input())
+
+L = []
+P = []
+
+for _ in range(n):
+    l, p = map(int, input().split())
+    L.append(l)
+    P.append(p)
+
+INF = 10**30
+dp = [INF] * (n + 1)
+dp[0] = 0
+
+for i in range(n - 1):
+    for k in range(i, -1, -1):
+        if dp[k] != INF and L[i] <= k + 1:
+            dp[k + 1] = min(dp[k + 1], dp[k] + P[i])
+
+ans = INF
+
+for k in range(n):
+    if L[n - 1] <= k + 1:
+        ans = min(ans, dp[k] + P[n - 1])
+
+print(ans if ans != INF else -1)
