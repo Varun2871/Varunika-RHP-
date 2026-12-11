@@ -1,0 +1,16 @@
+def dishes_until_limit(values, limit):
+    values.sort(reverse=True)
+    total = 0
+
+    for count, value in enumerate(values, start=1):
+        total += value
+        if total > limit:
+            return count
+
+    return len(values)
+n, x, y = map(int, input().split())
+sweetness = list(map(int, input().split()))
+saltiness = list(map(int, input().split()))
+
+print(min(dishes_until_limit(sweetness, x),
+          dishes_until_limit(saltiness, y)))
