@@ -1,0 +1,53 @@
+#include <bits/stdc++.h>
+using namespace std;
+
+int main() {
+    ios::sync_with_stdio(false);
+    cin.tie(nullptr);
+
+    int h, w, q;
+    cin >> h >> w >> q;
+
+    vector<set<int>> rows(h + 1), cols(w + 1);
+
+    for (int r = 1; r <= h; ++r) {
+        for (int c = 1; c <= w; ++c) {
+            rows[r].emplace_hint(rows[r].end(), c);
+            cols[c].emplace_hint(cols[c].end(), r);
+        }
+    }
+
+    int remaining = h * w;
+
+    auto destroy = [&](int r, int c) {
+        rows[r].erase(c);
+        cols[c].erase(r);
+        --remaining;
+    };
+
+    while (q--) {
+        int r, c;
+        cin >> r >> c;
+
+        auto horizontal = rows[r].lower_bound(c);
+        if (horizontal != rows[r].end() && *horizontal == c) {
+            destroy(r, c);
+            continue;
+        }
+
+        auto vertical = cols[c].lower_bound(r);
+
+      
+        int left  = horizontal == rows[r].begin() ? 0 : *prev(horizontal);
+        int right = horizontal == rows[r].end()   ? 0 : *horizontal;
+        int up    = vertical == cols[c].begin()    ? 0 : *prev(vertical);
+        int down  = vertical == cols[c].end()      ? 0 : *vertical;
+
+        if (left)  destroy(r, left);
+        if (right) destroy(r, right);
+        if (up)    destroy(up, c);
+        if (down)  destroy(down, c);
+    }
+
+    cout << remaining << '\n';
+}
