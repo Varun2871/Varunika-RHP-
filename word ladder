@@ -1,0 +1,17 @@
+s = list(input().strip())
+t = input().strip()
+n = len(s)
+
+print(sum(s[i] != t[i] for i in range(n)))
+
+# Make letters smaller, from left to right.
+for i in range(n):
+    if s[i] > t[i]:
+        s[i] = t[i]
+        print("".join(s))
+
+# Make letters larger, from right to left.
+for i in range(n - 1, -1, -1):
+    if s[i] < t[i]:
+        s[i] = t[i]
+        print("".join(s))
