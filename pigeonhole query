@@ -1,0 +1,47 @@
+#include <iostream>
+#include <vector>
+using namespace std;
+
+int main() {
+    ios::sync_with_stdio(false);
+    cin.tie(nullptr);
+
+    int n, q;
+    cin >> n >> q;
+
+    vector<int> nestOf(n + 1);
+    vector<int> pigeonCount(n + 1);
+
+    for (int i = 1; i <= n; i++) {
+        nestOf[i] = i;      // Pigeon i starts in nest i.
+        pigeonCount[i] = 1; // Each nest starts with one pigeon.
+    }
+
+    int crowded = 0;
+
+    for (int i = 0; i < q; i++) {
+        int type;
+        cin >> type;
+
+        if (type == 2) {
+            cout << crowded << '\n';
+        } else {
+            int pigeon, newNest;
+            cin >> pigeon >> newNest;
+
+            int oldNest = nestOf[pigeon];
+
+            pigeonCount[oldNest]--;
+            if (pigeonCount[oldNest] == 1) {
+                crowded--;
+            }
+
+            pigeonCount[newNest]++;
+            if (pigeonCount[newNest] == 2) {
+                crowded++;
+            }
+
+            nestOf[pigeon] = newNest;
+        }
+    }
+}
