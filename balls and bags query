@@ -1,0 +1,31 @@
+#include <iostream>
+#include <map>
+using namespace std;
+
+int main() {
+    int q;
+    cin >> q;
+
+    map<int, int> balls;  // ball number -> how many copies
+
+    for (int i = 0; i < q; i++) {
+        int type;
+        cin >> type;
+
+        if (type == 1) {
+            int x;
+            cin >> x;
+            balls[x]++;
+        } else if (type == 2) {
+            int x;
+            cin >> x;
+            balls[x]--;
+
+            if (balls[x] == 0) {
+                balls.erase(x);
+            }
+        } else {
+            cout << balls.size() << '\n';
+        }
+    }
+}
