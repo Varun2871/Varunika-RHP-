@@ -1,0 +1,30 @@
+#include<bits/stdc++.h>
+using namespace std;
+int main(){
+    ios::sync_with_stdio(false);
+    cin.tie(nullptr);
+
+    int n;
+    cin >> n;
+    long long pt = 0;
+    for(int ctr = 1;ctr<=n;ctr++){
+        int h;
+        cin >> h;
+        pt+=3*(h/5);
+        h = h%5;
+
+       while(h>0){
+        pt++;
+        if(pt%3 ==0){
+            h-=3;
+
+        }else{
+            h--;
+
+        }
+         }
+        } 
+    cout << pt << endl;
+    return  0;
+    
+}
