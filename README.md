@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0014-longest-common-prefix](https://github.com/Varun2871/Varunika-RHP-/tree/master/0014-longest-common-prefix) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Varun2871/Varunika-RHP-/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/Varun2871/Varunika-RHP-/tree/master/0027-remove-element) |
+| [0875-koko-eating-bananas](https://github.com/Varun2871/Varunika-RHP-/tree/master/0875-koko-eating-bananas) |
 ## String
 |  |
 | ------- |
@@ -55,4 +56,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0409-longest-palindrome](https://github.com/Varun2871/Varunika-RHP-/tree/master/0409-longest-palindrome) |
+## Binary Search
+|  |
+| ------- |
+| [0875-koko-eating-bananas](https://github.com/Varun2871/Varunika-RHP-/tree/master/0875-koko-eating-bananas) |
 <!---LeetCode Topics End-->
