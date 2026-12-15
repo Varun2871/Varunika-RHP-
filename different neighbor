@@ -1,0 +1,41 @@
+#include <algorithm>
+#include <iostream>
+#include <vector>
+using namespace std;
+
+int main() {
+    ios::sync_with_stdio(false);
+    cin.tie(nullptr);
+
+    int n;
+    cin >> n;
+
+    vector<int> color(n), answer(n, n);
+    for (int i = 0; i < n; i++) {
+        cin >> color[i];
+    }
+
+    int distance = n;
+    for (int i = 1; i < n; i++) {
+        if (color[i] != color[i - 1]) {
+            distance = 1;
+        } else {
+            distance++;
+        }
+        answer[i] = distance;
+    }
+
+    distance = n;
+    for (int i = n - 2; i >= 0; i--) {
+        if (color[i] != color[i + 1]) {
+            distance = 1;
+        } else {
+            distance++;
+        }
+        answer[i] = min(answer[i], distance);
+    }
+
+    for (int i = 0; i < n; i++) {
+        cout << answer[i] << (i == n - 1 ? '\n' : ' ');
+    }
+}
