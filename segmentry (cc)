@@ -1,0 +1,36 @@
+#include <bits/stdc++.h>
+const int INF=1e9;
+using namespace std;
+int find(vector<int>& arr,int node,int nl,int nr,int ql,int qr){
+if(nr<ql || qr<nl){
+return INF;
+}
+if(nl<=ql && qr<=nr){
+return arr[node];
+}
+int mid=(nl+nr)/2;
+int lmax=find(arr,2*node,nl,mid,ql,qr);
+int rmax=find(arr,2*node+1,mid+1,nr,ql,qr);
+return max(lmax,rmax);
+}
+int main(){
+int n,q;
+cin>>n>>q;
+int N=1;
+while(N<n){
+N=N*2;
+}
+vector<int> arr(N*2,-INF);
+for(int i=N;i<N+n;i++){
+cin>>arr[i];
+}
+for(int i=0;i<N;i++){
+arr[i]=max(arr[i*2],arr[i*2+1]);
+}
+while(q--){
+int ql,qr;
+cin>>ql>>qr;
+cout<<find(arr,1,1,N,ql,qr)<<endl;
+}
+return 0;
+}
