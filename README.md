@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0027-remove-element](https://github.com/Varun2871/Varunika-RHP-/tree/master/0027-remove-element) |
 | [0349-intersection-of-two-arrays](https://github.com/Varun2871/Varunika-RHP-/tree/master/0349-intersection-of-two-arrays) |
 | [0875-koko-eating-bananas](https://github.com/Varun2871/Varunika-RHP-/tree/master/0875-koko-eating-bananas) |
+| [1865-finding-pairs-with-a-certain-sum](https://github.com/Varun2871/Varunika-RHP-/tree/master/1865-finding-pairs-with-a-certain-sum) |
 ## String
 |  |
 | ------- |
@@ -57,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0349-intersection-of-two-arrays](https://github.com/Varun2871/Varunika-RHP-/tree/master/0349-intersection-of-two-arrays) |
 | [0409-longest-palindrome](https://github.com/Varun2871/Varunika-RHP-/tree/master/0409-longest-palindrome) |
+| [1865-finding-pairs-with-a-certain-sum](https://github.com/Varun2871/Varunika-RHP-/tree/master/1865-finding-pairs-with-a-certain-sum) |
 ## Greedy
 |  |
 | ------- |
@@ -83,4 +85,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Varun2871/Varunika-RHP-/tree/master/0005-longest-palindromic-substring) |
+## Design
+|  |
+| ------- |
+| [1865-finding-pairs-with-a-certain-sum](https://github.com/Varun2871/Varunika-RHP-/tree/master/1865-finding-pairs-with-a-certain-sum) |
 <!---LeetCode Topics End-->
