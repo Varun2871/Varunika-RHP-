@@ -3,10 +3,8 @@ public:
     int rob(vector<int>& nums) {
         int prev2 = 0;
         int prev1 = 0;
-
-        for (int i = 0; i < nums.size(); i++) {
-            int curr = max(prev1, prev2 + nums[i]);
-
+        for (int i = nums.size() - 1;i>=0; i--) {
+            int curr = max(prev1, nums[i]+prev2);
             prev2 = prev1;
             prev1 = curr;
         }
