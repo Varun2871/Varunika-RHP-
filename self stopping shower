@@ -1,0 +1,23 @@
+n, k, t = map(int, input().split())
+times = list(map(int, input().split()))
+
+times.append(t)  
+times.sort()
+
+presses = 0
+if times[0] != 0:
+    presses = 1
+
+previous = 0
+
+for time in times:
+    if time > t:
+        break
+
+    gap = time - previous
+    if gap > k:
+        presses += (gap - 1) // k
+
+    previous = time
+
+print(presses)
