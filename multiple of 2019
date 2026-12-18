@@ -1,0 +1,16 @@
+s = input().strip()
+
+f = [0] * 2019
+f[0] = 1
+
+r = 0
+p = 1
+ans = 0
+
+for c in reversed(s):
+    r = (r + int(c) * p) % 2019
+    ans += f[r]
+    f[r] += 1
+    p = (p * 10) % 2019
+
+print(ans)
