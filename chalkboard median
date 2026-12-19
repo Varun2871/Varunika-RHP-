@@ -1,0 +1,44 @@
+#include <bits/stdc++.h>
+using namespace std;
+
+int main() {
+    ios::sync_with_stdio(false);
+    cin.tie(nullptr);
+
+    int x, q;
+    cin >> x >> q;
+
+    priority_queue<int> left;
+    priority_queue<int, vector<int>, greater<int>> right;
+
+    left.push(x);
+
+    while (q--) {
+        int a, b;
+        cin >> a >> b;
+
+        int nums[2] = {a, b};
+
+        for (int num : nums) {
+            if (num <= left.top()) {
+                left.push(num);
+            } else {
+                right.push(num);
+            }
+
+            if (left.size() > right.size() + 1) {
+                right.push(left.top());
+                left.pop();
+            }
+
+            if (right.size() > left.size()) {
+                left.push(right.top());
+                right.pop();
+            }
+        }
+
+        cout << left.top() << '\n';
+    }
+
+    return 0;
+}
