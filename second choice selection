@@ -1,0 +1,79 @@
+#include <bits/stdc++.h>
+using namespace std;
+
+int main() {
+    ios::sync_with_stdio(false);
+    cin.tie(nullptr);
+
+    int n, m;
+    cin >> n >> m;
+
+    vector<int> base(n + 1, 0);
+    vector<vector<pair<int, int>>> adj(n + 1);
+
+    for (int i = 0; i < m; i++) {
+        int a, b;
+        cin >> a >> b;
+
+        base[a]++;
+        adj[a].push_back({b, 1});
+    }
+    vector<int> order(n);
+
+    iota(order.begin(), order.end(), 1);
+
+    sort(order.begin(), order.end(), [&](int a, int b) {
+        if (base[a] != base[b])
+            return base[a] > base[b];
+
+        return a < b;
+    });
+
+    // Combine repeated transfers
+    for (int k = 1; k <= n; k++) {
+        sort(adj[k].begin(), adj[k].end());
+
+        vector<pair<int, int>> temp;
+
+        for (auto [v, cnt] : adj[k]) {
+            if (!temp.empty() && temp.back().first == v) {
+                temp.back().second += cnt;
+            } else {
+                temp.push_back({v, cnt});
+            }
+        }
+
+        adj[k] = move(temp);
+    }
+    vector<int> mark(n + 1, 0);
+
+    for (int k = 1; k <= n; k++) {
+
+        for (auto [v, cnt] : adj[k]) {
+            mark[v] = k;
+        }
+
+        int winner = -1;
+        int best = -1;
+        for (int v : order) {
+            if (v != k && mark[v] != k) {
+                winner = v;
+                best = base[v];
+                break;
+            }
+        }
+        for (auto [v, cnt] : adj[k]) {
+            int votes = base[v] + cnt;
+
+            if (votes > best ||
+                (votes == best && (winner == -1 || v < winner))) {
+                best = votes;
+                winner = v;
+            }
+        }
+
+        cout << winner << '\n';
+    }
+
+    return 0;
+}
