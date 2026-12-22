@@ -65,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/Varun2871/Varunika-RHP-/tree/master/0009-palindrome-number) |
+| [0062-unique-paths](https://github.com/Varun2871/Varunika-RHP-/tree/master/0062-unique-paths) |
 | [0263-ugly-number](https://github.com/Varun2871/Varunika-RHP-/tree/master/0263-ugly-number) |
 | [3360-stone-removal-game](https://github.com/Varun2871/Varunika-RHP-/tree/master/3360-stone-removal-game) |
 ## Hash Table
@@ -99,6 +100,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Varun2871/Varunika-RHP-/tree/master/0005-longest-palindromic-substring) |
 | [0042-trapping-rain-water](https://github.com/Varun2871/Varunika-RHP-/tree/master/0042-trapping-rain-water) |
+| [0062-unique-paths](https://github.com/Varun2871/Varunika-RHP-/tree/master/0062-unique-paths) |
 | [0198-house-robber](https://github.com/Varun2871/Varunika-RHP-/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/Varun2871/Varunika-RHP-/tree/master/0213-house-robber-ii) |
 ## Manacher
@@ -121,4 +123,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3360-stone-removal-game](https://github.com/Varun2871/Varunika-RHP-/tree/master/3360-stone-removal-game) |
+## Combinatorics
+|  |
+| ------- |
+| [0062-unique-paths](https://github.com/Varun2871/Varunika-RHP-/tree/master/0062-unique-paths) |
 <!---LeetCode Topics End-->
