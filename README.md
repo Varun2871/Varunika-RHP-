@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Varun2871/Varunika-RHP-/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/Varun2871/Varunika-RHP-/tree/master/0027-remove-element) |
 | [0042-trapping-rain-water](https://github.com/Varun2871/Varunika-RHP-/tree/master/0042-trapping-rain-water) |
+| [0136-single-number](https://github.com/Varun2871/Varunika-RHP-/tree/master/0136-single-number) |
 | [0162-find-peak-element](https://github.com/Varun2871/Varunika-RHP-/tree/master/0162-find-peak-element) |
 | [0198-house-robber](https://github.com/Varun2871/Varunika-RHP-/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/Varun2871/Varunika-RHP-/tree/master/0213-house-robber-ii) |
@@ -141,4 +142,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0994-rotting-oranges](https://github.com/Varun2871/Varunika-RHP-/tree/master/0994-rotting-oranges) |
 | [1926-nearest-exit-from-entrance-in-maze](https://github.com/Varun2871/Varunika-RHP-/tree/master/1926-nearest-exit-from-entrance-in-maze) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0136-single-number](https://github.com/Varun2871/Varunika-RHP-/tree/master/0136-single-number) |
 <!---LeetCode Topics End-->
