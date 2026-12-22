@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0213-house-robber-ii](https://github.com/Varun2871/Varunika-RHP-/tree/master/0213-house-robber-ii) |
 | [0349-intersection-of-two-arrays](https://github.com/Varun2871/Varunika-RHP-/tree/master/0349-intersection-of-two-arrays) |
 | [0875-koko-eating-bananas](https://github.com/Varun2871/Varunika-RHP-/tree/master/0875-koko-eating-bananas) |
+| [0994-rotting-oranges](https://github.com/Varun2871/Varunika-RHP-/tree/master/0994-rotting-oranges) |
 | [1865-finding-pairs-with-a-certain-sum](https://github.com/Varun2871/Varunika-RHP-/tree/master/1865-finding-pairs-with-a-certain-sum) |
 | [1926-nearest-exit-from-entrance-in-maze](https://github.com/Varun2871/Varunika-RHP-/tree/master/1926-nearest-exit-from-entrance-in-maze) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Varun2871/Varunika-RHP-/tree/master/1961-check-if-string-is-a-prefix-of-array) |
@@ -131,9 +132,11 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Breadth-First Search
 |  |
 | ------- |
+| [0994-rotting-oranges](https://github.com/Varun2871/Varunika-RHP-/tree/master/0994-rotting-oranges) |
 | [1926-nearest-exit-from-entrance-in-maze](https://github.com/Varun2871/Varunika-RHP-/tree/master/1926-nearest-exit-from-entrance-in-maze) |
 ## Matrix
 |  |
 | ------- |
+| [0994-rotting-oranges](https://github.com/Varun2871/Varunika-RHP-/tree/master/0994-rotting-oranges) |
 | [1926-nearest-exit-from-entrance-in-maze](https://github.com/Varun2871/Varunika-RHP-/tree/master/1926-nearest-exit-from-entrance-in-maze) |
 <!---LeetCode Topics End-->
