@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0349-intersection-of-two-arrays](https://github.com/Varun2871/Varunika-RHP-/tree/master/0349-intersection-of-two-arrays) |
 | [0875-koko-eating-bananas](https://github.com/Varun2871/Varunika-RHP-/tree/master/0875-koko-eating-bananas) |
 | [1865-finding-pairs-with-a-certain-sum](https://github.com/Varun2871/Varunika-RHP-/tree/master/1865-finding-pairs-with-a-certain-sum) |
+| [1926-nearest-exit-from-entrance-in-maze](https://github.com/Varun2871/Varunika-RHP-/tree/master/1926-nearest-exit-from-entrance-in-maze) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Varun2871/Varunika-RHP-/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## String
 |  |
@@ -127,4 +128,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/Varun2871/Varunika-RHP-/tree/master/0062-unique-paths) |
+## Breadth-First Search
+|  |
+| ------- |
+| [1926-nearest-exit-from-entrance-in-maze](https://github.com/Varun2871/Varunika-RHP-/tree/master/1926-nearest-exit-from-entrance-in-maze) |
+## Matrix
+|  |
+| ------- |
+| [1926-nearest-exit-from-entrance-in-maze](https://github.com/Varun2871/Varunika-RHP-/tree/master/1926-nearest-exit-from-entrance-in-maze) |
 <!---LeetCode Topics End-->
