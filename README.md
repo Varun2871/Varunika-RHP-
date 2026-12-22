@@ -62,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0009-palindrome-number](https://github.com/Varun2871/Varunika-RHP-/tree/master/0009-palindrome-number) |
 | [0263-ugly-number](https://github.com/Varun2871/Varunika-RHP-/tree/master/0263-ugly-number) |
+| [3360-stone-removal-game](https://github.com/Varun2871/Varunika-RHP-/tree/master/3360-stone-removal-game) |
 ## Hash Table
 |  |
 | ------- |
@@ -112,4 +113,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Varun2871/Varunika-RHP-/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+## Simulation
+|  |
+| ------- |
+| [3360-stone-removal-game](https://github.com/Varun2871/Varunika-RHP-/tree/master/3360-stone-removal-game) |
 <!---LeetCode Topics End-->
