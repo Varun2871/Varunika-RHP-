@@ -46,10 +46,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/Varun2871/Varunika-RHP-/tree/master/0021-merge-two-sorted-lists) |
+| [0206-reverse-linked-list](https://github.com/Varun2871/Varunika-RHP-/tree/master/0206-reverse-linked-list) |
 ## Recursion
 |  |
 | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/Varun2871/Varunika-RHP-/tree/master/0021-merge-two-sorted-lists) |
+| [0206-reverse-linked-list](https://github.com/Varun2871/Varunika-RHP-/tree/master/0206-reverse-linked-list) |
 ## Stack
 |  |
 | ------- |
