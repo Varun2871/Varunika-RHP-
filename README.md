@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1844-replace-all-digits-with-characters](https://github.com/Varun2871/Varunika-RHP-/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Varun2871/Varunika-RHP-/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Varun2871/Varunika-RHP-/tree/master/2124-check-if-all-as-appears-before-all-bs) |
+| [2262-total-appeal-of-a-string](https://github.com/Varun2871/Varunika-RHP-/tree/master/2262-total-appeal-of-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Varun2871/Varunika-RHP-/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Trie
 |  |
@@ -80,6 +81,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0349-intersection-of-two-arrays](https://github.com/Varun2871/Varunika-RHP-/tree/master/0349-intersection-of-two-arrays) |
 | [0409-longest-palindrome](https://github.com/Varun2871/Varunika-RHP-/tree/master/0409-longest-palindrome) |
 | [1865-finding-pairs-with-a-certain-sum](https://github.com/Varun2871/Varunika-RHP-/tree/master/1865-finding-pairs-with-a-certain-sum) |
+| [2262-total-appeal-of-a-string](https://github.com/Varun2871/Varunika-RHP-/tree/master/2262-total-appeal-of-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Varun2871/Varunika-RHP-/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Greedy
 |  |
@@ -110,6 +112,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0062-unique-paths](https://github.com/Varun2871/Varunika-RHP-/tree/master/0062-unique-paths) |
 | [0198-house-robber](https://github.com/Varun2871/Varunika-RHP-/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/Varun2871/Varunika-RHP-/tree/master/0213-house-robber-ii) |
+| [2262-total-appeal-of-a-string](https://github.com/Varun2871/Varunika-RHP-/tree/master/2262-total-appeal-of-a-string) |
 ## Manacher
 |  |
 | ------- |
