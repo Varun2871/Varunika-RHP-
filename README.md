@@ -73,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0009-palindrome-number](https://github.com/Varun2871/Varunika-RHP-/tree/master/0009-palindrome-number) |
 | [0062-unique-paths](https://github.com/Varun2871/Varunika-RHP-/tree/master/0062-unique-paths) |
 | [0263-ugly-number](https://github.com/Varun2871/Varunika-RHP-/tree/master/0263-ugly-number) |
+| [0319-bulb-switcher](https://github.com/Varun2871/Varunika-RHP-/tree/master/0319-bulb-switcher) |
 | [0390-elimination-game](https://github.com/Varun2871/Varunika-RHP-/tree/master/0390-elimination-game) |
 | [3360-stone-removal-game](https://github.com/Varun2871/Varunika-RHP-/tree/master/3360-stone-removal-game) |
 ## Hash Table
@@ -151,4 +152,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0136-single-number](https://github.com/Varun2871/Varunika-RHP-/tree/master/0136-single-number) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Varun2871/Varunika-RHP-/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
