@@ -75,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0263-ugly-number](https://github.com/Varun2871/Varunika-RHP-/tree/master/0263-ugly-number) |
 | [0319-bulb-switcher](https://github.com/Varun2871/Varunika-RHP-/tree/master/0319-bulb-switcher) |
 | [0390-elimination-game](https://github.com/Varun2871/Varunika-RHP-/tree/master/0390-elimination-game) |
+| [0672-bulb-switcher-ii](https://github.com/Varun2871/Varunika-RHP-/tree/master/0672-bulb-switcher-ii) |
 | [3360-stone-removal-game](https://github.com/Varun2871/Varunika-RHP-/tree/master/3360-stone-removal-game) |
 ## Hash Table
 |  |
@@ -141,6 +142,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Breadth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/Varun2871/Varunika-RHP-/tree/master/0672-bulb-switcher-ii) |
 | [0994-rotting-oranges](https://github.com/Varun2871/Varunika-RHP-/tree/master/0994-rotting-oranges) |
 | [1926-nearest-exit-from-entrance-in-maze](https://github.com/Varun2871/Varunika-RHP-/tree/master/1926-nearest-exit-from-entrance-in-maze) |
 ## Matrix
@@ -152,8 +154,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0136-single-number](https://github.com/Varun2871/Varunika-RHP-/tree/master/0136-single-number) |
+| [0672-bulb-switcher-ii](https://github.com/Varun2871/Varunika-RHP-/tree/master/0672-bulb-switcher-ii) |
 ## Brainteaser
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/Varun2871/Varunika-RHP-/tree/master/0319-bulb-switcher) |
+## Depth-First Search
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/Varun2871/Varunika-RHP-/tree/master/0672-bulb-switcher-ii) |
 <!---LeetCode Topics End-->
