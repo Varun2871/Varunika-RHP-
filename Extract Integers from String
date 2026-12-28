@@ -1,0 +1,24 @@
+class Solution:
+    def extractInt(self, s):
+        nums = []
+        num = ""
+        
+        for ch in s:
+            if ch.isdigit():
+                
+                num += ch
+                
+            else:
+                if num != "":
+                    nums.append(num)
+                    num = ""
+                    
+        if num != "":
+            nums.append(num)
+
+
+
+                    
+        return nums             
+        
+        
