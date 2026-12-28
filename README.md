@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1926-nearest-exit-from-entrance-in-maze](https://github.com/Varun2871/Varunika-RHP-/tree/master/1926-nearest-exit-from-entrance-in-maze) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Varun2871/Varunika-RHP-/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3842-toggle-light-bulbs](https://github.com/Varun2871/Varunika-RHP-/tree/master/3842-toggle-light-bulbs) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Varun2871/Varunika-RHP-/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## String
 |  |
 | ------- |
@@ -170,4 +171,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0672-bulb-switcher-ii](https://github.com/Varun2871/Varunika-RHP-/tree/master/0672-bulb-switcher-ii) |
+## Prefix Sum
+|  |
+| ------- |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Varun2871/Varunika-RHP-/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 <!---LeetCode Topics End-->
