@@ -1,0 +1,25 @@
+class Solution {
+public:
+    bool isPalinSent(string &s) {
+        string processed = "";
+        
+        for (char c : s) {
+            if (isalnum(c)) {  // Keep only letters and numbers
+                processed += tolower(c);  // Convert to lowercase and add
+            }
+        }
+        
+        int left = 0;
+        int right = processed.length() - 1;
+        
+        while (left < right) {
+            if (processed[left] != processed[right]) {
+                return false;  
+            }
+            left++;
+            right--;
+        }
+        
+        return true;  
+    }
+};
