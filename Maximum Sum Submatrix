@@ -1,0 +1,30 @@
+class Solution {
+public:
+    int maxRectSum(vector<vector<int>>& mat) {
+        int n = mat.size();
+        int m = mat[0].size();
+        int maxSum = INT_MIN;
+        
+        for (int top = 0; top < n; top++) {
+            vector<int> temp(m, 0);
+            
+            for (int bottom = top; bottom < n; bottom++) {
+                for (int j = 0; j < m; j++) {
+                    temp[j] += mat[bottom][j];
+                }
+                
+                int currentMax = temp[0];
+                int globalMax = temp[0];
+                
+                for (int j = 1; j < m; j++) {
+                    currentMax = max(temp[j], currentMax + temp[j]);
+                    globalMax = max(globalMax, currentMax);
+                }
+                
+                maxSum = max(maxSum, globalMax);
+            }
+        }
+        
+        return maxSum;
+    }
+};
