@@ -3,9 +3,9 @@ class Solution {
 public:
     int minLights(vector<int>& lights) {
         int n = lights.size();
-        vector<int> diff(n, 0);
 
-        // Mark the coverage of existing bulbs
+        vector<int> diff(n + 1, 0);
+
         for (int i = 0; i < n; i++) {
             int v = lights[i];
 
@@ -14,21 +14,21 @@ public:
                 int r = min(n - 1, i + v);
 
                 diff[l]++;
-                if (r + 1 < n) {
-                    diff[r + 1]--;
-                }
+                diff[r + 1]--;
             }
         }
 
-        int sum = 0;
+        int coverage = 0;
         int cnt = 0;
         int ans = 0;
-        for (int i = 0; i < n; i++) {
-            sum += diff[i];
 
-            if (sum == 0) {
+        for (int i = 0; i < n; i++) {
+            coverage += diff[i];
+
+            if (coverage == 0) {
                 cnt++;
-            } else {
+            } 
+            else {
                 ans += (cnt + 2) / 3;
                 cnt = 0;
             }
