@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0014-longest-common-prefix](https://github.com/Varun2871/Varunika-RHP-/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/Varun2871/Varunika-RHP-/tree/master/0020-valid-parentheses) |
 | [0409-longest-palindrome](https://github.com/Varun2871/Varunika-RHP-/tree/master/0409-longest-palindrome) |
+| [1796-second-largest-digit-in-a-string](https://github.com/Varun2871/Varunika-RHP-/tree/master/1796-second-largest-digit-in-a-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/Varun2871/Varunika-RHP-/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Varun2871/Varunika-RHP-/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Varun2871/Varunika-RHP-/tree/master/2053-kth-distinct-string-in-an-array) |
@@ -89,6 +90,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0349-intersection-of-two-arrays](https://github.com/Varun2871/Varunika-RHP-/tree/master/0349-intersection-of-two-arrays) |
 | [0409-longest-palindrome](https://github.com/Varun2871/Varunika-RHP-/tree/master/0409-longest-palindrome) |
+| [1796-second-largest-digit-in-a-string](https://github.com/Varun2871/Varunika-RHP-/tree/master/1796-second-largest-digit-in-a-string) |
 | [1865-finding-pairs-with-a-certain-sum](https://github.com/Varun2871/Varunika-RHP-/tree/master/1865-finding-pairs-with-a-certain-sum) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Varun2871/Varunika-RHP-/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2262-total-appeal-of-a-string](https://github.com/Varun2871/Varunika-RHP-/tree/master/2262-total-appeal-of-a-string) |
